@@ -16,6 +16,8 @@ Ward-Beck Systems M480A, 1975|8. Wiki page: [M480A on WBSps.ca](https://wardbeck
 
 **On the WBSps forum (2006|39 - 2014|47):** [2 topics](FORUM.md): what owners and technicians said about it.
 
+**Rumblings from the factory:** [10 answers](RUMBLINGS.md) from the Beck family: how it was made, bought and looked after.
+
 <!-- /module data -->
 
 ## Photos
